@@ -32,7 +32,7 @@ Let's compare the encoding cost for a 30 minute 1080p video (H.264/AAC, 30fps). 
 
 | Azure Media Services | Ravnur Media Services | Difference |
 | --- | --- | --- |
-| $3.71 | $0.15 | 94% |
+| $3.71 | $0.15 | -94% |
 
 **Calculations**
 
