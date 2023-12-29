@@ -40,6 +40,12 @@ Let's compare the encoding cost for a 30 minute 1080p video (H.264/AAC, 30fps). 
 
 **AMS**. AMS creates two HD files (1080p and 720p) and HD files have a multiplier of 2.25. It also creates 3 SD files (480p, 360p, 240p) that have a multiplier of 1.25. The cost per output minute is $0.015. Therefore, the AMS cost is 2(30min*2.25*$0.015) + 3(30min*1.25*$0.015)=$3.7125
 
+Let's look at an all-up comparison of RMS and AMS. As we did in the previous example, we'll look at the costs when uploading 5000 minutes of HD video during the month.
+| Service | Subscription fee | Fixed costs | Encoding costs | Total monthly cost |
+| ---| --- | ---| --- | --- |
+| Azure Media Services | none | $64.50 | $618.75 | $683.25 |
+| Ravnur Media Services | $499 | $120 | $24.13 | $643.13 |
+
 Looking at the total costs we can see that the economic breakpoint is at approximately 4650 input minutes per month, and beyond that amount of video, RMS becomes increasingly attractive.
 
 # What are the streaming and storage costs?
